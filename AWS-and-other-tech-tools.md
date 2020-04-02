@@ -1,0 +1,3 @@
+https://aws.amazon.com/amplify/ can give you faster start for your app. Also have a look at Lambda https://aws.amazon.com/lambda/, it natively supports Java, Go, PowerShell, Node.js, C#, Python, and Ruby code, and provides a Runtime API which allows you to use any additional programming languages to author your functions.
+
+Heroku https://www.heroku.com/? It runs cloud-based applications, in case you need to host many clients, have wait times, and need to upload or organize things - and can run off many different programming languages.
